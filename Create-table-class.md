@@ -20,6 +20,13 @@ for declaring primary key use NUT_PRIMARY_KEY macro, if primary key is auto incr
 ```cpp
 NUT_DECLARE_FIELD(type, property_name, read_method_name, write_method_name)
 ```
+##Additional meta data
+| Macro                         | Description                                      |
+| ----------------------------- |:-------------------------------------------------|
+| NUT_NOT_NULL(x)               | The field *x* is not allowed to store NULL value |
+| NUT_LEN(x, len)               | Max length of *x* is *len* in string types and in numeric typed field *x* will be store in *len* bytes   |
+| NUT_DEFAULT_VALUE(x, def)     | Default value of *x* is *def*                    |
+| NUT_UNIQUE(x)                 | Field *x* is unique (Not imlemented yet!)        |
 
 ## Sample table
 ```cpp
