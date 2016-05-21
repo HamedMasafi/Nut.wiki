@@ -10,6 +10,12 @@ NUT_DECLARE_FIELD(int, id, id, setId)
 
 for declaring primary key use NUT_PRIMARY_KEY macro, if primary key is auto increment use NUT_PRIMARY_AUTO_INCREMENT
 
+| Macro                         | Description                                     |
+| ----------------------------- |:------------------------------------------------|
+| NUT_PRIMARY_KEY(x)            | The field *x* is primary key                    |
+| NUT_AUTO_INCREMENT(x)         | The field *x* is auto increment                 |
+| NUT_PRIMARY_AUTO_INCREMENT(x) | The field *x* is primary key and auto increment |
+
 ##Declare field
 ```cpp
 NUT_DECLARE_FIELD(type, property_name, read_method_name, write_method_name)
