@@ -1,0 +1,30 @@
+Database class must inherits from Database class.
+Database class can have NUT_DB_VERSION for declaring version number, version will be stored in database if upgrade needed.
+```
+NUT_DB_VERSION(major, minor)
+```
+
+for every table in database NUT_DECLARE_TABLE macro should be use, usage:
+```
+NUT_DECLARE_TABLE(class_name, table_name)
+```
+
+Sample database class:
+```cpp
+class Post;
+class Comment;
+class WeblogDatabase : public Database
+{
+    Q_OBJECT
+
+    NUT_DB_VERSION(1, 1)
+
+    NUT_DECLARE_TABLE(Post, post)
+
+    NUT_DECLARE_TABLE(Comment, comment)
+
+public:
+    WeblogDatabase();
+};
+```
+
