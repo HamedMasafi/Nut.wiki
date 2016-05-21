@@ -36,3 +36,18 @@ public:
 
 };
 ```
+
+##Declare child table
+If current table has one-to-many relation ship it must be declared. For example post table has a slave table named comment, every post has many comment:
+```cpp
+NUT_DECLARE_CHILD_TABLE(Comment, comments)
+```
+
+First argument id table name and second is field name, m_comments must be initalized in constructor:
+```cpp
+Post::Post(QObject *parent) : Table(parent),
+    m_comments(new TableSet<Comment>(this)), m_id(0), m_title("")
+{
+
+}
+```
