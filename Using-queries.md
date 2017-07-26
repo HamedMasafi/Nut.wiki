@@ -8,7 +8,7 @@ auto q = db.posts().query()
     ->setWhete(Post::idField() == 1)
     ->toList();
 ```
-Now _q_ contains QList<Post*> and can be used in code. query has other commands like: sum, avg, max, min and etc
+Now _q_ contains **QList<Post*>** and can be used in code. query has other commands like: sum, avg, max, min and etc
 
 ```cpp
 auto post = db.posts().query()
@@ -23,3 +23,8 @@ else
 ```
 
 
+```cpp
+auto post = db.posts().query()
+    ->setWhete(Post::idField().in(QList<int>() << 1 << 2 << 3 << 4) || Post::isAccepted())
+    ->first();
+```
