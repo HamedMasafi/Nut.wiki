@@ -43,6 +43,7 @@ class Post : public Table
 
     NUT_DECLARE_FIELD(QDateTime, saveDate, saveDate, setSaveDate)
 
+    NUT_LEN(body, 200)
     NUT_DECLARE_FIELD(QString, body, body, setBody)
 public:
     explicit Post(QObject *tableSet = 0);
