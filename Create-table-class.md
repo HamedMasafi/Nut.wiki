@@ -1,6 +1,6 @@
 The class must inherits from Table class
 
-##Add primary key field
+## Add primary key field
 Primary key can be auto increment
 
 ```cpp
@@ -16,11 +16,11 @@ for declaring primary key use NUT_PRIMARY_KEY macro, if primary key is auto incr
 | NUT_AUTO_INCREMENT(x)         | The field *x* is auto increment                 |
 | NUT_PRIMARY_AUTO_INCREMENT(x) | The field *x* is primary key and auto increment |
 
-##Declare field
+## Declare field
 ```cpp
 NUT_DECLARE_FIELD(type, property_name, read_method_name, write_method_name)
 ```
-##Additional meta data
+## Additional meta data
 | Macro                         | Description                                      |
 | ----------------------------- |:-------------------------------------------------|
 | NUT_NOT_NULL(x)               | The field *x* is not allowed to store NULL value |
@@ -50,7 +50,7 @@ public:
 };
 ```
 
-##Declare child table
+## Declare child table
 If current table has one-to-many relation ship it must be declared. For example post table has a slave table named comment, every post has many comment:
 ```cpp
 NUT_DECLARE_CHILD_TABLE(Comment, comments)
