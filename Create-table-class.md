@@ -8,7 +8,7 @@ NUT_PRIMARY_AUTO_INCREMENT(id)
 NUT_DECLARE_FIELD(int, id, id, setId)
 ```
 
-for declaring primary key use NUT_PRIMARY_KEY macro, if primary key is auto increment use NUT_PRIMARY_AUTO_INCREMENT
+for declaring primary key use _NUT_PRIMARY_KEY_ macro, if primary key is auto increment use _NUT_PRIMARY_AUTO_INCREMENT_
 
 | Macro                         | Description                                     |
 | ----------------------------- |:------------------------------------------------|
@@ -27,6 +27,7 @@ NUT_DECLARE_FIELD(type, property_name, read_method_name, write_method_name)
 | NUT_LEN(x, len)               | Max length of *x* is *len* in string types and in numeric typed field *x* will be store in *len* bytes   |
 | NUT_DEFAULT_VALUE(x, def)     | Default value of *x* is *def*                    |
 | NUT_UNIQUE(x)                 | Field *x* is unique (Not imlemented yet!)        |
+| NUT_DISPLAY_NAME(field, name) | Sets display name for field (used in model creation |
 
 ## Sample table
 ```cpp
@@ -65,3 +66,5 @@ Post::Post(QObject *parent) : Table(parent),
 
 }
 ```
+
+For more example take a look at _tests/common_ folder
