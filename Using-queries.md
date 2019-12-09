@@ -1,15 +1,17 @@
 # Creating query
+Calling method _query_ on a TableSet return a Query<T> class that can be used for query from database. For example:
 ```cpp
-auto q = db.posts().query();
+auto q = db.posts().query(); // type of q is Query<Post>
 ```
-
+Almost all methods of Query<T> returns itself, so a complicate command can be written into single command.
 You can also create query in one command:
+
 ```cpp
 auto q = db.posts().query()
-    ->setWhete(Post::idField() == 1)
+    ->where(Post::idField() == 1)
     ->toList();
 ```
-Now, _q_ contains **QList<Post*>** and can be used in code. query has other commands like: sum, avg, max, min and etc
+Now, _q_ contains _QList<Post*>_ and can be used in code. query has other commands like: sum, avg, max, min and etc
 
 ## Getting first record in query
 ```cpp
