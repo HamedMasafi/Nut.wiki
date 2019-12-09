@@ -14,7 +14,7 @@ Now, _q_ contains **QList<Post*>** and can be used in code. query has other comm
 ## Getting first record in query
 ```cpp
 auto post = db.posts().query()
-    ->setWhete(Post::idField() == 1)
+    ->where(Post::idField() == 1)
     ->first();
 
 if(post)
