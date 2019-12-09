@@ -58,6 +58,12 @@ auto count = q.count(Post::idField());
 ## Checking field exists in list of values
 ```cpp
 auto post = db.posts().query()
-    ->where(Post::idField().in(QList<int>() << 1 << 2 << 3 << 4) || Post::isAccepted())
-    ->first();
+    ->where(Post::idField().in(QList<int>() << 1 << 2 << 3 << 4))
+    ->toList();
+```
+
+```cpp
+auto post = db.posts().query()
+    ->where(Post::idField().in({1, 2, 3, 4}))
+    ->toList();
 ```
