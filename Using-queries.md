@@ -26,14 +26,14 @@ else
 ## Sorting result
 ```cpp
 auto posts = db.posts().query()
-    ->whete(Post::idField() == 1)
+    ->where(Post::idField() == 1)
     ->orderBy(Post::idField())
     ->toList();
 ```
 Also you can sort descending by adding **!** to field name
 ```cpp
 auto posts = db.posts().query()
-    ->whete(Post::idField() == 1)
+    ->where(Post::idField() == 1)
     ->orderBy(!Post::idField())
     ->toList();
 ```
@@ -56,6 +56,6 @@ auto count = q.count(Post::idField());
 ## Checking field exists in list of values
 ```cpp
 auto post = db.posts().query()
-    ->setWhete(Post::idField().in(QList<int>() << 1 << 2 << 3 << 4) || Post::isAccepted())
+    ->where(Post::idField().in(QList<int>() << 1 << 2 << 3 << 4) || Post::isAccepted())
     ->first();
 ```
