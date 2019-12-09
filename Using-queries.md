@@ -11,7 +11,7 @@ auto q = db.posts().query()
     ->where(Post::idField() == 1)
     ->toList();
 ```
-Now, _q_ contains _QList<Post*>_ and can be used in code. query has other commands like: sum, avg, max, min and etc
+Now, _q_ contains _Nut::RowList<Post>_ and can be used in code. query has other commands like: sum, avg, max, min and etc
 
 ## Getting first record in query
 ```cpp
