@@ -1,15 +1,17 @@
 Database class must inherits from Database class.
+
+## Versioning
 Database class can have NUT_DB_VERSION for declaring version number, version will be stored in database if upgrade needed.
 ```cpp
 NUT_DB_VERSION(version)
 ```
-
+## Declare tables
 for every table in database NUT_DECLARE_TABLE macro should be use, usage:
 ```cpp
 NUT_DECLARE_TABLE(class_name, table_name)
 ```
 
-Sample database class:
+## Sample database class:
 ```cpp
 class Post;
 class Comment;
