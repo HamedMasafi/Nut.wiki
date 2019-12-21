@@ -18,3 +18,6 @@ Nut is advanced, Powerful and easy to use ORM for Qt5
 * [Objects life cycle in Nut](Shared-pointer-and-regular-mode)
 
 * [Supported datatypes](Supported-datatypes)
+
+# Help needed!
+Any document improvement or text and grammar correction to wiki pages are more than welcome
