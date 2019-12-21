@@ -30,7 +30,9 @@ public:
 
 Child tables should initalize in constructor, Example:
 ```cpp
-WeblogDatabase::WeblogDatabase() : Database(), m_posts(new TableSet<Post>(this)), m_comments(new TableSet<Comment>(this))
+WeblogDatabase::WeblogDatabase() : Database(), 
+        m_posts(new TableSet<Post>(this)),
+        m_comments(new TableSet<Comment>(this))
 {
 }
 ```
