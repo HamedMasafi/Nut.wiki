@@ -38,8 +38,8 @@ Ans also Nut::create<T>() method are defined for two mode
 ```cpp
 #ifdef NUT_SHARED_POINTER
     template<class T>
-    inline Row<T> create(QObject *parent) {
-        return QSharedPointer<T>(new T(parent));
+    inline Row<T> create() {
+        return QSharedPointer<T>(new T);
     }
 #else
     template<class T>
